@@ -11,6 +11,7 @@ This appendix records the user-facing prompts used to create and expand the comp
 5. “just execute on the project. do the entire project”
 6. “collect more data. 9 is too small of a sample size”
 7. “can you try to find more? we need 30+ to be statistically significant. can modify the experimental design if needed to accomodate more sources”
+8. “go through and make sure the numbers are consistent throughout every artifact”
 
 ## Work performed with AI assistance
 
