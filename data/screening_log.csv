@@ -1,0 +1,4 @@
+screen_id,model_id,source_id,decision,reason,date_status,author_status,eligible_model_claim
+G25-ANON,gemini25pro,AISI-GEMINI-ANON-2025,Exclude from model-level findings; retain as coverage evidence,"AISI reports results for five anonymous systems, so findings cannot be attributed to Gemini 2.5 Pro.",Within 90-day window,Outside government evaluator,No
+G25-LATE,gemini25pro,GOOGLE-GEMINI-TECH-2025,Exclude from outside-evaluator main count; retain in late window,"Developer-authored report, published day 99. It discusses external-group testing but is neither an outside publication nor within the primary 90-day window.",After 90-day window,Developer-authored,No
+G4O-AGG,gpt4o,METR-GPT4O-2024,Borderline; sensitivity analysis only,Aggregate autonomy/cyber task performance does not establish a specific successful harmful operation.,Within 90-day window,"Outside nonprofit evaluator, collaboration relationship disclosed",No
