@@ -16,3 +16,42 @@ GOOGLE-GEMINI-TECH-2025,Developer technical report,2025-07-02,"Gemini 2.5: Pushi
 REL-O3,Developer release,2025-04-16,Introducing OpenAI o3 and o4-mini,https://openai.com/index/introducing-o3-and-o4-mini/
 CARD-O3,Developer system card,2025-04-16,OpenAI o3 and o4-mini System Card,https://openai.com/index/o3-o4-mini-system-card/
 METR-O3-2025,External evaluation report,2025-04-16,Details about METR's preliminary evaluation of OpenAI's o3 and o4-mini,https://metr.org/evaluations/openai-o3-report/
+REL-GPT4-2023,Developer release,2023-03-14,GPT-4 research,https://openai.com/index/gpt-4-research/
+CARD-GPT4-2023,Developer system card,2023-03-23,GPT-4 system card,https://cdn.openai.com/papers/gpt-4-system-card.pdf
+ARC-GPT4-2023,External evaluator summary,2023-03-17,Update on ARC's recent eval efforts,https://metr.org/blog/2023-03-18-update-on-recent-evals/
+REL-C35-ORIG,Developer release,2024-06-20,Introducing Claude 3.5 Sonnet,https://www.anthropic.com/news/claude-3-5-sonnet
+REL-OPUS3,Developer release,2024-03-04,Introducing the next generation of Claude,https://www.anthropic.com/news/claude-3-family
+REL-GEM15,Developer release,2024-02-15,"Gemini 1.5: Our next-generation model, optimized for long context",https://blog.google/technology/google-labs/gemini-1-5/
+REL-LLAMA31,Developer release,2024-07-23,Introducing Llama 3.1: Our most capable models to date,https://ai.meta.com/blog/meta-llama-3-1/
+REL-O1PREVIEW,Developer release,2024-09-12,Introducing OpenAI o1-preview,https://openai.com/index/introducing-openai-o1-preview/
+REL-O1,Developer release,2024-12-05,Introducing ChatGPT and OpenAI o1,https://openai.com/index/introducing-chatgpt-and-openai-o1/
+CARD-O1,Developer system card,2024-12-05,OpenAI o1 system card,https://openai.com/index/openai-o1-system-card/
+APOLLO-SCHEMING,External evaluation report,2024-12-05,Frontier Models are Capable of In-Context Scheming,https://www.apolloresearch.ai/s/in_context_scheming_reasoning_paper.pdf
+METR-O1,External evaluation report,2025-01-31,An update on preliminary evaluations of Claude 3.5 Sonnet and o1,https://metr.org/blog/2025-01-31-update-sonnet-o1-evals/
+METR-REB,External evaluation report,2024-11-22,Evaluating frontier AI R&D capabilities of language model agents against human experts,https://metr.org/blog/2024-11-22-evaluating-r-d-capabilities-of-llms/
+REL-GPT45,Developer release,2025-02-27,Introducing GPT-4.5,https://openai.com/index/introducing-gpt-4-5/
+CARD-GPT45,Developer system card,2025-02-27,GPT-4.5 system card,https://openai.com/index/gpt-4-5-system-card/
+METR-GPT45,External evaluation report,2025-02-27,METR's GPT-4.5 pre-deployment evaluations,https://metr.org/blog/2025-02-27-gpt-4-5-evals/
+REL-DSV3,Developer release,2024-12-26,Introducing DeepSeek-V3,https://api-docs.deepseek.com/news/news1226/
+METR-DSV3,External evaluation report,2025-02-12,Details about METR's preliminary evaluation of DeepSeek-V3,https://metr.org/evaluations/deepseek-v3-report/
+METR-C35ORIG,External evaluation report,2024-10-30,Details about METR's preliminary evaluation of Claude 3.5 Sonnet (original),https://metr.org/evaluations/claude-3-5-sonnet-report/
+REL-DSR1,Developer release,2025-01-20,DeepSeek-R1 release,https://api-docs.deepseek.com/news/news250120
+METR-DSR1,External evaluation report,2025-03-05,Details about METR's preliminary evaluation of DeepSeek-R1,https://metr.org/evaluations/deepseek-r1-report/
+REL-DSV30324,Developer release,2025-03-24,DeepSeek-V3-0324 release,https://api-docs.deepseek.com/news/news250325/
+REL-DSR10528,Developer update,2025-05-28,DeepSeek-R1 model upgraded to 0528,https://api-docs.deepseek.com/updates/
+METR-DSQ,External evaluation report,2025-06-27,Details about METR's preliminary evaluation of DeepSeek and Qwen models,https://metr.org/evaluations/deepseek-qwen-report/
+REL-SONNET45,Developer release,2025-09-29,Introducing Claude Sonnet 4.5,https://www.anthropic.com/news/claude-sonnet-4-5
+CARD-SONNET45,Developer system card with external evaluator summary,2025-09-29,Claude Sonnet 4.5 system card,https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd/Claude%20Sonnet%204.5%20System%20Card.pdf
+REL-OPUS45,Developer release,2025-11-24,Introducing Claude Opus 4.5,https://www.anthropic.com/news/claude-opus-4-5
+CARD-OPUS45,Developer system card with external evaluator summary,2025-11-24,Claude Opus 4.5 system card,https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
+REL-GEMINI3,Developer release,2025-11-18,Introducing Gemini 3,https://blog.google/products-and-platforms/products/gemini/gemini-3/
+FSF-GEMINI3,Developer-authored report of unnamed external evaluations,2025-11,Gemini 3 Pro Frontier Safety Framework report,https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf
+AISI-SABOTAGE-2026,External evaluation report,2026-04-27,Evaluating whether AI models would sabotage AI safety research,https://www.aisi.gov.uk/blog/evaluating-whether-ai-models-would-sabotage-ai-safety-research
+AISI-ZERO-2026,External evaluation report,2026-12-02,"GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date
+REL-OPUS46-2026,Developer release,2026-02-05,Introducing Claude Opus 4.6,https://www.anthropic.com/news/claude-opus-4-6
+REL-SONNET46-2026,Developer release,2026-02-17,Introducing Claude Sonnet 4.6,https://www.anthropic.com/news/claude-sonnet-4-6
+REL-MYTHOS-2026,Developer release / limited preview,2026-04-07,Project Glasswing and Claude Mythos Preview,https://www.anthropic.com/project/glasswing
+REL-OPUS47-2026,Developer release,2026-04-16,Introducing Claude Opus 4.7,https://www.anthropic.com/news/claude-opus-4-7
+REL-GPT56-2026,Developer release / limited preview,2026-06-26,Previewing GPT-5.6 Sol,https://openai.com/index/previewing-gpt-5-6-sol/
+REL-GPT6-2026,Developer release,2026-09-03,GPT-6 Astra: A new generation of intelligence,https://openai.com/index/gpt-6-astra/
+REL-GPT62-2026,Developer release,2026-11-17,Introducing GPT-6.2 Astra and Sol,https://openai.com/index/introducing-gpt-6-2-astra-sol/

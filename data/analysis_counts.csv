@@ -1,4 +1,19 @@
-model_id,Elaboration: quantitative/method detail absent from card body,Elaboration: comparative result absent from card body,Elaboration / distinct external measurement,Same-day card disclosure / confirmation
-claude35u,1,2,0,0
-claude37,0,0,1,0
-o3,0,0,0,1
+model_id,Card states result by day 90,Card gives related summary; external detail adds a result,Specific result absent from card body,Card links to external report by day 90,No card result located in reviewed sources,Developer card reproduces outside finding
+claude35u,0,3,2,0,0,0
+claude37,0,0,1,0,0,0
+claudemythospreview,0,0,0,0,0,1
+claudeopus45,0,0,0,0,0,2
+claudeopus46,0,0,0,0,0,1
+claudeopus47,0,0,0,0,0,1
+claudesonnet45,0,0,0,0,0,1
+claudesonnet46,0,0,0,0,0,1
+deepseekr1,0,0,1,0,0,0
+deepseekr10528,0,0,2,0,0,0
+deepseekv3,0,0,1,0,0,0
+gpt4,1,0,0,0,0,0
+gpt45,1,0,0,0,0,0
+gpt62astra,0,0,1,0,0,0
+gpt6astra,0,0,1,0,0,0
+o1,1,2,0,0,0,0
+o1preview,0,0,1,0,1,0
+o3,1,0,0,0,0,0

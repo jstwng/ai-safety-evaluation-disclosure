@@ -1,47 +1,44 @@
 # Independent AI Safety Evaluation Decision Memo
 
-**To:** Policymakers and AI safety regulators
-
-**From:** Mateo Solis and Justin Wang
-
-**Subject:** What five model cases show about outside safety evaluations
-
+**To:** Policymakers and AI safety regulators  
+**From:** Mateo Solis and Justin Wang  
+**Subject:** What an expanded comparative record shows about outside safety evaluations
 
 ## Decision
 
-Require developers to publish a clear record of outside safety testing alongside each major model release. The record should identify who tested the model, when testing occurred, what access the evaluator received, whether the developer saw the findings before release, and where the full results can be read. Keep developer cards and outside reports linked, with dated revisions so readers can tell what was public on launch day and what was added later.
+Require a dated, public evaluation register alongside major frontier-model releases. It should identify who tested each model version, when tests occurred, what access and collaboration the evaluator received, whether findings were shared before release, and which results the developer card states, summarizes, links, or reproduces. Preserve dated card versions so readers can compare release-day disclosure with the day-90 record.
 
-This is a transparency recommendation. The study does not show that an outside evaluator found a serious risk the developer had never seen. In several cases, evaluators tested a pre-release model or shared results with the developer before launch.
+The project supports clearer disclosure. It does not establish that an outside evaluator found a severe risk the developer had never seen.
 
 ## What the evidence says
 
-We reviewed five selected releases from OpenAI, Anthropic, and Google DeepMind. Nine distinct candidate claims were coded; five met the study’s main risk screen and four were kept as borderline. Four of the five in-scope claims contained an outside measurement or specific result that the developer’s card body did not state. One result about o3’s reward-hacking attempts was summarized in OpenAI’s card on the same day as the outside report.
+The expanded ledger covers 27 purposively selected releases from 2023 through 2026 and 47 candidate claims. Twenty-seven pass the primary risk and attribution screen; six are borderline, 11 fall after day 90, and three cannot be attributed to a named model. The 27 eligible claims span 18 models and are clustered in a small number of reports. They should not be treated as independent observations or as a representative market rate.
 
-The reports became public from release day to 39 days afterward for the five in-scope claims; the middle value was 28 days. That is the time until publication, not the time until the evaluator discovered the issue. The government evaluation of upgraded Claude 3.5 Sonnet happened before release, and results were shared with Anthropic. METR received early o3 checkpoints and information from OpenAI. These relationships matter when interpreting the public timeline.
+The claim-weighted median publication lag is 28 days, from release day to day 90. Four eligible claims have the key result in a card by day 90; five have a related card summary while outside detail adds a result; seven outside findings are reproduced in developer cards; ten specific results are absent from reviewed card text; and one has no card result located. The 2026 UK AISI sabotage comparison appears in Anthropic’s Opus 4.7 system card with its 0%, 3%, 4%, and 7% model-specific continuation rates, while AISI’s standalone report was published afterward. The evaluator remains the source of those findings even where the card disclosed them.
 
-The Google case also shows a measurement problem. The UK AI Safety Institute published an in-window report about five models but did not name them. Google later published a model card after day 90 and a technical report on day 99. We cannot attribute the anonymous results to Gemini 2.5 Pro, so the case is “no attributable outside result identified,” not proof that no result existed.
+AISI also reported that GPT-6 Astra solved its Zero Energy simulated enterprise cyber range in all 11 completed runs and GPT-6.2 Astra in 12 of 12. The test had cyber safeguards disabled and a misconfiguration that gave models more starting access than intended. This demonstrates performance in a controlled range, not a live cyberattack or safeguarded deployment. GPT-5.6 Sol’s 0-of-12 result is retained as late-window evidence because its report appeared 159 days after release.
+
+Older cases show the same disclosure distinction. AISI’s Claude 3.5 findings involved pre-deployment testing and were shared with Anthropic before launch. METR’s o3 reward-hacking result was summarized in OpenAI’s card on the same day as METR’s report. Publication lag cannot tell readers when an evaluator found a behavior or when a developer learned about it.
 
 ## Recommended disclosure rule
 
-For each major release, require a dated, public evaluation register containing:
+For each major release, require a public register that includes:
 
-1. **Evaluator identity and type:** government institute, university, nonprofit, testing company, or individual researcher.
-2. **Testing timeline:** model version, start/end dates, whether the model was publicly available, and report publication date.
-3. **Access and relationship:** early access, developer funding, shared data, checkpoints, technical context, and whether findings were sent to the developer before release.
-4. **Findings and limits:** tested behavior, method, comparator, uncertainty, and what the test does not establish.
-5. **Card mapping:** which claims are stated in the card body, which are only linked to full reports, and the date each item became public.
-6. **Revision history:** preserve prior card versions and identify additions after launch.
+1. **Evaluator and author:** organization, evaluator type, named authors, and any subcontractor or partner.
+2. **Model and version:** exact checkpoint or snapshot, release date, and whether the tested version matches the released version.
+3. **Test timeline:** test start/end dates, report publication date, and whether testing preceded release.
+4. **Access and relationship:** early access, developer-provided checkpoints or context, funding, shared findings, and collaboration.
+5. **Publication conditions:** confidentiality terms, publication rights, review periods, redaction authority, and any limits on what the evaluator could disclose.
+6. **Findings and uncertainty:** methods, comparators, sample sizes, uncertainty, safeguards active during testing, and what results do not establish.
+7. **Card mapping:** exact result stated in the card, summarized, linked, reproduced from outside work, or not included.
+8. **Revision history:** prior card versions and dates for any additions after release.
 
-This would improve accountability without pretending that a card is a complete safety audit or that an outside organization is automatically independent. An evaluator should be credited for the public report it authored, even if testing was collaborative; the developer’s prior knowledge should be recorded separately.
-
-## What to do about evaluation access
-
-Offer a protected pre-release access channel for qualified government and research evaluators when the model has plausible high-impact cyber, biological, or autonomous capabilities. Set written rules for confidentiality, publication rights, responsible disclosure, and how developers must respond. The case study supports the value of documenting this channel, but it does not establish which organizations should qualify or whether a large open bug-bounty market would work.
+A register should preserve evaluator origin even when a developer card reproduces the finding. It should code a relationship as unknown when sources do not disclose it, rather than treating missing information as proof of independence.
 
 ## What to measure next
 
-Keep the 90-day window as the primary comparison, then report days 91–180 separately. Do not extend the primary window just because few reports appear: the later interval answers a different question about how long publication takes. Expand the model roster and evaluator search, include earlier releases to test whether disclosure practices changed over time, and conduct a sensitivity analysis that excludes evaluations with disclosed developer support.
+Keep day 0–90 as the primary comparison and publish day 91–180 separately. For analysis, report results at three levels: claim, report-model pair, and model. Then repeat the comparison after excluding disclosed developer-assisted evaluations and after applying stricter and broader risk screens. A pre-registered release roster and systematic search of evaluator reports would help reduce selection bias.
 
 ## Plain-language takeaway
 
-Outside evaluations sometimes publish useful numbers and testing details that are missing from a company’s safety summary. But a missing number does not prove the company was unaware of it. The best immediate policy is to make the testing relationship, timeline, results, and card revisions visible so the public can see who tested what and when.
+Outside evaluators sometimes publish useful measurements that a developer card does not contain. In other cases, a company card publishes the outside result before the evaluator’s own report. Public timelines alone cannot reveal who knew what privately. A dated register showing the evaluator, access, methods, finding origin, and card treatment would make that record easier to assess.
