@@ -13,7 +13,7 @@ This repository contains a source-linked comparative case study of outside safet
 
 ## Reproduce the analysis
 
-Install Python with `pandas` and `matplotlib`, then open the notebook and run all cells. The notebook expects to be run with its working directory set to `outputs/notebooks/`. It reads the CSV files from `../data/` and saves figures to `../figures/`.
+Install Python with `pandas` and `matplotlib`, then open the notebook and run all cells. Run the notebook with its folder as the working directory: `outputs/notebooks/` in the local deliverables folder or `notebooks/` in this repository. It reads CSV files from `../data/` and saves figures to `../figures/`.
 
 ## Scope and interpretation
 
