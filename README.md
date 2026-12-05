@@ -16,7 +16,7 @@ This repository contains a source-linked, purposive comparison of public outside
 
 Use Python with `pandas` and `matplotlib`. Open `notebooks/comparative_analysis.ipynb` and run all cells with the notebook folder as the working directory. It reads CSV files from `../data/` and saves figures to `../figures/`. Run it from `outputs/notebooks/` in the local deliverables folder or `notebooks/` in this repository.
 
-The build script that regenerates the CSVs, notebook, and figures is `work/build_analysis.py`; the PDF renderer is `work/render_project_pdfs.py` in the local project workspace.
+The scripts in `scripts/` regenerate the CSVs, notebook, matplotlib figures, and PDFs. From the repository root, run `python scripts/build_analysis.py` and then `python scripts/render_project_pdfs.py`. Dependencies are Python, pandas, matplotlib, and reportlab.
 
 ## Scope and interpretation
 
