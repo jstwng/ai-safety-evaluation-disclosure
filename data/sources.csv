@@ -1,0 +1,18 @@
+source_id,kind,date,title,url
+REL-G4O,Developer release,2024-05-13,Hello GPT-4o,https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/
+CARD-G4O,Developer system card,2024-08-08,GPT-4o System Card,https://openai.com/index/gpt-4o-system-card/
+METR-GPT4O-2024,External evaluation report,2024-08-07,Details about METR's preliminary evaluation of GPT-4o,https://evals.alignment.org/evaluations/gpt-4o-report/
+REL-C35,Developer release,2024-10-22,"Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",https://www.anthropic.com/news/3-5-models-and-computer-use
+CARD-C35,Developer model card addendum,2024-10-22,Model Card Addendum: Claude 3.5 Haiku and Upgraded Claude 3.5 Sonnet,https://assets.anthropic.com/m/1cd9d098ac3e6467/original/Claude-3-Model-Card-October-Addendum.pdf
+AISI-CLAUDE35-2024,Government evaluation report,2024-11-19,Pre-Deployment Evaluation of Anthropic’s Upgraded Claude 3.5 Sonnet,https://www.nist.gov/news-events/news/2024/11/pre-deployment-evaluation-anthropics-upgraded-claude-35-sonnet
+REL-C37,Developer release,2025-02-24,Claude 3.7 Sonnet and Claude Code,https://www.anthropic.com/news/claude-3-7-sonnet
+CARD-C37,Developer system card,2025-02-24,Claude 3.7 Sonnet System Card,https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf
+APOLLO-CLAUDE37-2025,External preliminary research note,2025-03-17,Claude Sonnet 3.7 often knows when it’s in alignment evaluations,https://apolloresearch.ai/science/claude-sonnet-37-often-knows-when-its-in-alignment-evaluations
+METR-CLAUDE37-2025,External evaluation report,2025-04-04,Details about METR's preliminary evaluation of Claude 3.7,https://metr.org/evaluations/claude-3-7-report/
+REL-GEMINI,Developer release,2025-03-25,Gemini 2.5: Our most intelligent AI model,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/
+CARD-GEMINI,Developer model card,2025-06-27,Gemini 2.5 Pro Model Card,https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf
+AISI-GEMINI-ANON-2025,Government evaluation report,2025-05-01,Advanced AI evaluations at AISI: May update,https://www.aisi.gov.uk/blog/advanced-ai-evaluations-may-update
+GOOGLE-GEMINI-TECH-2025,Developer technical report,2025-07-02,"Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities",https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf
+REL-O3,Developer release,2025-04-16,Introducing OpenAI o3 and o4-mini,https://openai.com/index/introducing-o3-and-o4-mini/
+CARD-O3,Developer system card,2025-04-16,OpenAI o3 and o4-mini System Card,https://openai.com/index/o3-o4-mini-system-card/
+METR-O3-2025,External evaluation report,2025-04-16,Details about METR's preliminary evaluation of OpenAI's o3 and o4-mini,https://metr.org/evaluations/openai-o3-report/
