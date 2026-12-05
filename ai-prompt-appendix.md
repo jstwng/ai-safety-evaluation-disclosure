@@ -10,14 +10,15 @@ This appendix records the user-facing prompts used to create and expand the comp
 4. “no like i want you to create artifacts like csvs, jupyter notebooks you used to analyze the data, graph pngs, etc. use matplotlib”
 5. “just execute on the project. do the entire project”
 6. “collect more data. 9 is too small of a sample size”
+7. “can you try to find more? we need 30+ to be statistically significant. can modify the experimental design if needed to accomodate more sources”
 
 ## Work performed with AI assistance
 
 - Read the Canvas Milestone 2 feedback and project materials to identify the revised historical scope, unit of analysis, evaluator-relationship coding, fixed 90-day window, late-window treatment, and distinction between finding origin and developer-card disclosure.
 - Located and reviewed primary developer release posts, system cards, government evaluation reports, and evaluator reports for 27 selected releases from 2023 through 2026.
-- Expanded the original nine-claim pilot to 47 candidate claims, with a transparent screening log for 27 eligible, six borderline, 11 late-window, and three unattributable records.
+- Expanded the original nine-claim pilot to 48 candidate claims, with 28 eligible, six borderline, 11 late-window, and three unattributable records. The broader sensitivity inventory now includes 39 model-attributable claims across 25 models and 30 reports, keeping late card status unresolved.
 - Recorded release/report dates, evaluator identities and disclosed relationships, card disclosures, evidence quality, and limitations in linked CSV files.
-- Applied the stated inclusion rules, calculated descriptive counts with Python, generated the plots with matplotlib, and created a reproducible Jupyter notebook.
+- Added Palisade shutdown-prompt trial data and UK AISI cyber-range budget results; calculated a model-stratified CMH test and paired model-level sign test; generated the plots with matplotlib; and created a reproducible quantitative-extension notebook.
 - Drafted the comparative paper, stakeholder decision memo, and this prompt appendix.
 
 ## Reproducibility notes

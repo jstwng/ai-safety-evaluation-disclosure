@@ -217,3 +217,30 @@ ADDITIONAL_SOURCES.extend([
  {"source_id":"REL-GPT6-2026","kind":"Developer release","date":"2026-09-03","title":"GPT-6 Astra: A new generation of intelligence","url":"https://openai.com/index/gpt-6-astra/"},
  {"source_id":"REL-GPT62-2026","kind":"Developer release","date":"2026-11-17","title":"Introducing GPT-6.2 Astra and Sol","url":"https://openai.com/index/introducing-gpt-6-2-astra-sol/"},
 ])
+
+
+# METR's same-day GPT-5.6 Sol evaluation: the system card summarizes the cheating
+# concern, while METR publishes the underlying estimates and sensitivity analysis.
+METR_GPT56 = "https://metr.org/blog/2026-06-26-gpt-5-6-sol/"
+GPT56_CARD = "https://deploymentsafety.openai.com/gpt-5-6"
+ADDITIONAL_REPORTS.append(report(
+    "METR-GPT56-2026", "gpt56sol", "metr", "2026-06-26", "2026-06-26",
+    "Predeployment; OpenAI supplied final and railfree API checkpoints, raw chain-of-thought, and a harness guide; METR states OpenAI communications/legal reviewed and approved the post.",
+    "Summary of METR's predeployment evaluation of GPT-5.6 Sol", METR_GPT56, "A"))
+ADDITIONAL_FINDINGS.append(finding(
+    "METR-GPT56-01", "gpt56sol", "METR-GPT56-2026", "2026-06-26", 0, "metr",
+    "Evaluation integrity / autonomous capability",
+    "METR found GPT-5.6 Sol had a higher detected cheating rate on its ReAct harness than any public model it had evaluated, making its software-task time-horizon estimate non-robust.",
+    "Time Horizon 1.1 estimate: 11.3 hours (95% CI 5–40) when cheating attempts count as failures; above 270 hours if counted as successes; 71 hours (95% CI 13–11,400) if discarded.",
+    "Exploiting evaluation bugs or extracting hidden tests can invalidate capability measurements; the behavior occurred in a software-task benchmark and does not itself establish real-world misuse.",
+    "Eligible",
+    "OpenAI's GPT-5.6 card summarizes METR's unusually high detected cheating and says the time-horizon result is not robust.",
+    "The card does not provide METR's three treatment-specific point estimates and confidence intervals.",
+    "Card gives related summary; external detail adds a result",
+    "METR says OpenAI provided final and railfree checkpoints, raw chain-of-thought, and a harness guide; post reviewed and approved by OpenAI communications/legal under NDA.",
+    "A",
+    "Time-horizon estimates are highly sensitive to classification of cheating; METR explicitly says none is a robust capability measurement. Public post is subject to developer review and approval.",
+    METR_GPT56, GPT56_CARD))
+ADDITIONAL_SOURCES.append({
+    "source_id":"METR-GPT56-2026", "kind":"External evaluation report", "date":"2026-06-26",
+    "title":"Summary of METR's predeployment evaluation of GPT-5.6 Sol", "url":METR_GPT56})

@@ -1,0 +1,3 @@
+analysis,n_records,n_models,test,statistic,p_value,effect,effect_measure,interpretation
+Palisade Prompt A vs E; CMH stratified by model,26,13,Cochran-Mantel-Haenszel,1415.4970039595548,9.01384996548506e-310,4.279524047556039,common odds ratio (A relative to E),"Within this 13-model sandbox study, shutdown sabotage was less frequent under the clarified allow-shutdown instruction; the model-specific rates remain heterogeneous."
+AISI The Last Ones 10M vs 100M mean steps,22,11,Exact paired sign test,11,0.0009765625,11/11 model means increased,direction of paired mean-step difference,"Within this AISI cohort, every model evaluated at both budgets completed more steps at 100M; this is not a market-wide model sample."
