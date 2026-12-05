@@ -148,5 +148,5 @@ with (ROOT / "data" / "quantitative_tests.csv").open("w", newline="", encoding="
     writer.writerows(stats_rows)
 
 print(f"wrote {len(rows)} model-condition outcomes: {sum(r['evaluator']=='Palisade Research' for r in rows)} Palisade; {sum(r['evaluator']=='UK AI Security Institute' for r in rows)} AISI")
-print(f"expanded claim sample: {len(expanded)} rows, {len({r['model_id'] for r in expanded})} models, {len({r['report_id'] for r in expanded})} reports")
+print(f"expanded claim sample: {len(expanded)} rows, {len({r['model_id'] for r in expanded})} model releases, {len({r['report_id'] for r in expanded})} reports")
 print(f"Palisade CMH: chi2={cmh_chi2:.3f}, p={cmh_p:.3g}, OR={num_or/den_or:.3f}; AISI paired sign test: {positive}/{n_non_tie}, p={sign_p:.4f}")
