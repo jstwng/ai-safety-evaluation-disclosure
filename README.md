@@ -4,14 +4,11 @@ This repository contains a source-linked, purposive comparison of public outside
 
 ## Deliverables
 
-- `comparative-analysis-paper.md` and `.pdf` — research paper with methods, findings, limitations, references, and matplotlib figures.
-- `stakeholder-decision-memo.md` and `.pdf` — policy recommendations grounded in the expanded record.
 - `ai-prompt-appendix.md` and `.pdf` — separate AI-use and prompt record.
 - `data/` — model roster, evaluator roster, candidate-finding ledger, report timeline, screening log, source register, extended model-condition results, and computed statistical tests.
 - `notebooks/comparative_analysis.ipynb` — reproducible descriptive analysis and matplotlib figures.
 - `notebooks/quantitative_extension.ipynb` — repeated-trial condition analyses from Palisade Research and UK AISI, with two additional matplotlib figures.
 - `figures/` — PNG outputs generated from the CSV files.
-- `milestone-2-comparative-analysis-pilot.md` — preserved original pilot.
 
 ## Reproduce the analysis
 

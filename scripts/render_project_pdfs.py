@@ -128,7 +128,5 @@ def build_pdf(md_path: Path, pdf_path: Path, title_page=False):
     doc = SimpleDocTemplate(str(pdf_path), pagesize=letter, rightMargin=.9*inch, leftMargin=.9*inch, topMargin=.85*inch, bottomMargin=.8*inch, title=md_path.stem.replace("-", " ").title(), author="Mateo Solis and Justin Wang")
     doc.build(story, onFirstPage=add_page_num, onLaterPages=add_page_num)
 
-build_pdf(OUT / "comparative-analysis-paper.md", OUT / "comparative-analysis-paper.pdf", title_page=True)
-build_pdf(OUT / "stakeholder-decision-memo.md", OUT / "stakeholder-decision-memo.pdf")
 build_pdf(OUT / "ai-prompt-appendix.md", OUT / "ai-prompt-appendix.pdf")
 print("PDFs created")
